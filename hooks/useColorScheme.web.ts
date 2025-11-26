@@ -1,21 +1,22 @@
 import { useEffect, useState } from "react";
 import { useColorScheme as useRNColorScheme } from "react-native";
 
-/**
- * To support static rendering, this value needs to be re-calculated on the client side for web
- */
 export function useColorScheme() {
   const [hasHydrated, setHasHydrated] = useState(false);
+  const systemColorScheme = useRNColorScheme();
 
   useEffect(() => {
     setHasHydrated(true);
   }, []);
 
-  const colorScheme = useRNColorScheme();
+  const colorScheme = hasHydrated ? (systemColorScheme || 'light') : 'light';
 
-  if (hasHydrated) {
-    return colorScheme;
-  }
+  const setColorScheme = (scheme: 'light' | 'dark') => {
+    console.log('Theme switching not implemented on web');
+  };
 
-  return "light";
+  return {
+    colorScheme,
+    setColorScheme,
+  };
 }
