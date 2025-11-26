@@ -1,0 +1,111 @@
+Create a comprehensive WhatsApp clone application called "ChatVerse" with the following specifications:
+
+🎨 DESIGN REQUIREMENTS:
+Clean, modern UI similar to WhatsApp but with unique identity
+Primary color scheme: Cyan (#00BCD4, #0097A7, #80DEEA)
+Secondary colors: Blue grey palette (#607D8B, #455A64)
+Rounded corners (12px radius)
+Subtle animations and transitions
+Platform-specific design guidelines (iOS Human Interface + Android Material Design)
+📱 TECHNICAL STACK:
+React Native with TypeScript
+Expo for development
+Firebase/Firestore for real-time database
+WebRTC for voice/video calls
+Node.js backend
+AWS S3 for media storage
+🔐 SECURITY FEATURES:
+End-to-end encryption using Signal Protocol
+JWT authentication
+Biometric login (Face ID/Touch ID/Fingerprint)
+Secure key storage in Keychain/Keystore
+SSL pinning implementation
+💬 CORE FUNCTIONALITIES:
+1. Messaging:
+
+Real-time text messaging with typing indicators
+Media sharing (images, videos, documents up to 100MB)
+Message status (sent, delivered, read)
+Reply, forward, delete messages
+Star important messages
+Chat search functionality
+2. Voice & Video Calls:
+
+High-quality peer-to-peer calls using WebRTC
+Call waiting, hold, mute features
+Call history with timestamps
+Push notifications for incoming calls
+Group voice/video calls (up to 8 participants)
+3. AI Integration (ChatGPT):
+
+Smart reply suggestions
+Real-time message translation
+Content summarization for long messages
+Automated responses for common queries
+Context-aware chat assistance
+4. Additional Features:
+
+Group chats with admin controls
+Status/Stories feature (24-hour disappearing)
+Broadcast messages to multiple contacts
+Contact synchronization with phone book
+Dark/Light theme toggle
+Offline message queuing
+Read receipts toggle
+📊 PERFORMANCE OPTIMIZATION:
+Lazy loading for message history
+Image compression before upload
+Efficient re-rendering with React.memo
+Memory management for large chats
+Battery optimization for background processes
+🎯 DEVELOPMENT PHASES:
+Phase 1 - Foundation (2 weeks):
+
+Set up React Native + Expo project
+Implement navigation structure
+Create reusable UI components
+Set up Firebase authentication
+Phase 2 - Core Features (4 weeks):
+
+Real-time messaging implementation
+E2E encryption integration
+Media sharing functionality
+Basic chat UI completion
+Phase 3 - Advanced Features (3 weeks):
+
+Voice/video calls with WebRTC
+ChatGPT API integration
+Group chat implementation
+Status feature development
+Phase 4 - Polish & Launch (2 weeks):
+
+Performance optimization
+Security testing and hardening
+Cross-platform testing
+App store deployment preparation
+✅ TESTING REQUIREMENTS:
+Message delivery and encryption testing
+Call quality across different networks
+Cross-platform compatibility (iOS & Android)
+Performance under heavy load (1000+ messages)
+Security vulnerability assessment
+User experience testing with real users
+📱 SCREENS TO DEVELOP:
+Splash Screen with animated logo
+Login/Registration with phone verification
+Chats List (main screen)
+Individual Chat Screen
+Contact List
+Call Screen (incoming/outgoing/active)
+Status/Stories View
+Group Info & Settings
+App Settings
+Profile Management
+🎨 SPECIFIC DESIGN ELEMENTS:
+Floating action button for new chat
+Swipe gestures for quick actions
+Haptic feedback for interactions
+Smooth page transitions
+Custom fonts (San Francisco for iOS, Roboto for Android)
+Adaptive icons and splash screens
+Deliver a complete, production-ready application that matches WhatsApp's reliability while offering enhanced AI features and superior cyan-themed UI/UX.
